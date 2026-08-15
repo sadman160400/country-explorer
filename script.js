@@ -3,6 +3,9 @@ var COUNTRY_API = "https://restcountries.com/v3.1/name/";
 var WEATHER_API = "https://api.openweathermap.org/data/2.5/weather";
 var WEATHER_KEY = "5055b151146417065445b73c2bb04d74";
 
+// CORS Proxy (fixes restcountries blocking)
+var PROXY = "https://corsproxy.io/?";
+
 // ===== Search Country =====
 function start() {
     var query = document.getElementById("searchInput").value.trim();
@@ -11,7 +14,10 @@ function start() {
         return;
     }
 
-    var webAddress = COUNTRY_API + query;
+    var oldContent = document.getElementById("displayArea");
+    oldContent.innerHTML = '<div class="insideDivs">Loading...</div>';
+
+    var webAddress = PROXY + encodeURIComponent(COUNTRY_API + query);
 
     fetch(webAddress)
     .then(res => {
@@ -21,7 +27,7 @@ function start() {
     .then(data => moreProcess(data))
     .catch(err => {
         console.log("Error:", err);
-        alert("Country not found! Try: Bangladesh, Japan, USA, India, etc.");
+        oldContent.innerHTML = '<div class="insideDivs"><b>Error:</b> ' + err.message + '</div>';
     });
 }
 
