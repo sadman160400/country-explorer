@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Explorer</title>
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>Country Explorer</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Search Section -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter country name (e.g. Bangladesh, Japan, USA)">
+        <button onclick="start()">Search Country</button>
+    </div>
+
+    <!-- Display Area -->
+    <div id="displayArea">
+        <div class="insideDivs">Search for a country to see results here</div>
+    </div>
+
+    <!-- Weather Modal (Simple) -->
+    <div id="weatherModal" class="modal">
+        <div class="modal-box">
+            <h3 id="weatherTitle">Weather Details</h3>
+            <div id="weatherContent"></div>
+            <button onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Country Explorer | MIS455 Assignment | APIs: restcountries.com & open-meteo.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

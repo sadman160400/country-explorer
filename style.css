@@ -1,0 +1,162 @@
+/* ===== Basic Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background-color: #333;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* ===== Search Box ===== */
+.search-box {
+    text-align: center;
+    padding: 30px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 300px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #0056b3;
+}
+
+/* ===== Display Area Grid ===== */
+#displayArea {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ===== Inside Divs (Country Cards) ===== */
+.insideDivs {
+    border: 2px solid grey;
+    margin: 10px;
+    padding: 15px;
+    background-color: antiquewhite;
+    text-align: center;
+}
+
+.insideDivs img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.insideDivs h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.insideDivs p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.insideDivs button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.insideDivs button:hover {
+    background-color: #218838;
+}
+
+/* ===== Weather Modal ===== */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 300px;
+}
+
+.modal-box h3 {
+    margin-bottom: 15px;
+}
+
+.modal-box p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.modal-box button {
+    margin-top: 15px;
+    padding: 8px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* ===== Footer ===== */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    #displayArea {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    #displayArea {
+        grid-template-columns: 1fr;
+    }
+}
